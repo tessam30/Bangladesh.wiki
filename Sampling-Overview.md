@@ -4,11 +4,11 @@
 Bangladesh is composed of seven divisions, 64 districts, and 488 upazilas. Each division is named after the largest city within the jurisdiction. The latter administrative unit is comparable to the county-level in the United States. See [here][2] for a full summary.
 
 ### Sampling notes      
-The sample is representative of rural areas in each of the seven divisions of the country plus the Feed the Future zones (*derived from [FTF Basline report][1]*):  
-1. Barisal  
+The sample is representative of rural areas in each of the seven divisions of the country plus the Feed the Future zones (italicized) (*derived from [FTF Basline report][1]*):  
+1. *Barisal*  
 2. Chittagong  
-3. Dhaka  
-4. Khulna  
+3. *Dhaka*  
+4. *Khulna*  
 5. Rajshahi  
 6. Rangpur  
 7. Sylhet  
