@@ -1,4 +1,4 @@
-![Administrative Divisions (http://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Bangladesh_divisions_english.svg/450px-Bangladesh_divisions_english.svg.png)
+![Administrative Divisions](http://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Bangladesh_divisions_english.svg/450px-Bangladesh_divisions_english.svg.png)  
 
 ### Administrative Geography  
 Bangladesh is composed of seven divisions, 64 districts, and 488 upazilas. Each division is named after the largest city within the jurisdiction. The latter administrative unit is comparable to the county-level in the United States. See [here][2] for a full summary.
