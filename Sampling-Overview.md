@@ -3,8 +3,8 @@
 ### Administrative Geography  
 Bangladesh is composed of seven divisions, 64 districts, and 488 upazilas. Each division is named after the largest city within the jurisdiction. The latter administrative unit is comparable to the county-level in the United States. See [here][2] for a full summary.
 
-### Sampling notes (*derived from [FTF Basline report][1]*)     
-The sample is representative of rural areas in each of the seven divisions of the country plus the Feed the Future zones:  
+### Sampling notes      
+The sample is representative of rural areas in each of the seven divisions of the country plus the Feed the Future zones (*derived from [FTF Basline report][1]*):  
 1. Barisal  
 2. Chittagong  
 3. Dhaka  
@@ -15,9 +15,9 @@ The sample is representative of rural areas in each of the seven divisions of th
 
 Around 6,500 households were surveyed using a two-stage stratified sampling design. In stage one, 325 PSUs were allocated to eight strata (7 divisions + FTF zones) using probability proportional-to-size based on the total number of households in each stratum. This step resulted in the following distribution of PSUs:
 
-| Division  | PSU distribution |
-| ------------- |-----: |
-| Barisal  | 21  |
+| Division  | PSU distribution | Households Sampled |
+| ------------- |-----: | -----:
+| Barisal  | 21  | 
 | Chittagong  | 48  |  
 | Dhaka  | 87  |
 | Khulna  | 27  |  
