@@ -1,0 +1,1 @@
+![Education System](http://en.wikipedia.org/wiki/Education_in_Bangladesh#mediaviewer/File:BangEduSys.png)
