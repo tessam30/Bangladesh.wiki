@@ -20,7 +20,7 @@
 |  R 	| Sanitation and water 	|
 |  S 	| Access to facilities  	|
 |  T 	| Economic events/shocks  	|
-|  U 	| social safety nets  	|
+|  U 	| Social Safety Nets  	|
 |  V 	| Migration & remittances 	|
 |  W 	| Anthropometry, health and illness  	|
 |  X 	| Household food consumption  	|
