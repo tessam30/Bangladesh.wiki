@@ -44,7 +44,7 @@ __Independent =  page / code number__
 33/j2_01; 02; 04; 05
     
 *Livestock Module*    
-*35/k1_01; 02a; 02b: Livestock holdings & eventually TLUs 
+* 35/k1_01; 02a; 02b: Livestock holdings & eventually TLUs 
     
 39/l1_01; 03; 04; 06; 07; 09  
 44/N_1; N_01; 05  
