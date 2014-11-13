@@ -43,6 +43,7 @@ __Independent =  page / code number__
 30/j1_01;02;02a;02b  
 33/j2_01; 02; 04; 05  
 35/k1_01; 02a; 02b  
+* Livestock holdings & eventually TLUs    
 39/l1_01; 03; 04; 06; 07; 09  
 44/N_1; N_01; 05  
 47/o1_02; 06; 10  
