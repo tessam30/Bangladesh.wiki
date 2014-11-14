@@ -19,21 +19,22 @@ __Independent =  page / code number__
 * 5/c04: length of unemployment
 
 *Asset vectors* 
-*Tropical livestock units cannot be calculated b/c in module d1, question q1_01, code 41 does not include animal names!*
 * *7-11/d1_02: These will be used to create a indices based on factor analysis.*  
 
 *Savings information*
 * 12/e01    
 * 12/e02
+* 13/f01  
+* 13/f02  
+  
+*Agricultural Production*  
+* 16/crop code  
+* 16/h1_01  
+* 16/h1_03  
+* 18/h2_01  
+* 16/h2_02  
+* 16/h2_04   
  
-13/f01  
-13/f02  
-16/crop code  
-16/h1_01  
-16/h1_03  
-18/h2_01  
-16/h2_02  
-16/h2_04  
 20/h3_01  
 22/h5_01; 02; 06; 07; 08; 12; 13; 14; 18  
 23/h5_19; 20; 24; 25; 26; 30; 31; 32; 36; 37; 38; 42  
