@@ -1,3 +1,9 @@
 ### Useful Background Papers to Consult  
 Estimating Wealth Effects without Expenditure Data-or Tears: An Application to Educational Enrollments in States of India. Deon Filmer and Lant H. Pritchett, *Demography*, Vol. 38, No. 1 (Feb., 2001), pp. 115-132  
 
+Benson, Todd, Jordan Chamberlin, and Ingrid Rhinehart. "An investigation of the spatial determinants of the local prevalence of poverty in rural Malawi." *Food Policy* 30.5 (2005): 532-550.  
+
+Jakobsen, Kristian. "Livelihood asset maps: a multidimensional approach to measuring risk-management capacity and adaptation policy targeting—a case study in Bhutan." *Regional Environmental Change* 13 (2013) 219-233.
+
+
+
