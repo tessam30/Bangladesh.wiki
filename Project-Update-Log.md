@@ -1,0 +1,13 @@
+### 11/17/2014 Update
+Finished processing the following modules as of 11/17/2014. Derived data needs to be run thorugh DQA process.  Completed modules are:  
+
+* 00_SetupGlobalsFolders
+* 01_hhchar - household demographic and employment information
+* 02_hhinfra - household infrastructure and infra index created using factor analysis
+* 03_hhpc - household physical capital and assets; wealth indices created; 
+* 04_tlus - tropical livestock units calculated; animal value estimated
+* 06_financial - household savings and loans information  
+
+TODO this week  
+* 07_shocks - household shocks
+* 05_nc -Create natural capital variables (land)
