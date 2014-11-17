@@ -5,5 +5,6 @@ Benson, Todd, Jordan Chamberlin, and Ingrid Rhinehart. "An investigation of the 
 
 Jakobsen, Kristian. "Livelihood asset maps: a multidimensional approach to measuring risk-management capacity and adaptation policy targeting—a case study in Bhutan." *Regional Environmental Change* 13 (2013) 219-233.
 
-
+What are the Sources of Risk and How do people cope? Insights from household surveys in 16 countries
+. (2014). Heltberg, R. Oviedo, A.M., Talukdar, F. The World Bank. pp 1-21.  
 
