@@ -3,14 +3,13 @@ The list below is the preliminary variable list that will be investigated as par
 
 ***
 
-*Dependent = shocks (p. 73-76)*  
+*Shocks (p. 73-76)*  
 * *Medical expenses due to injury or illness dominate. What should our criteria be for the type of shock?*  
 * *How recent does a shock have to be -- survey asks for 5 year recall*
 * *Was there any interest in looking at how households coped?*  
 
 ***
 
-__Independent =  page / code number__    
 *Education Module -- All these questions are mainly towards children in the household. Only 2 hoh answered them.* 
 *TODO: Need to create household level information from school information*     
 * *3/b2_01: attend school?*   
