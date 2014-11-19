@@ -4,9 +4,10 @@
 
 1. GPS information (Question A08)
 2. Survey Sampling Weights
-3. Expenditure calculations (or processed data)
-4. "Other" - where is this information contained
-5. Ownership of cultivable land -- What information determines this (2 and 8?). 
+3. Shocks - about 3,000 households do not appear to have responses to the shock module; Why?
+4. Expenditure calculations (or processed data)
+5. "Other" - where is this information contained
+6. Ownership of cultivable land -- What information determines this (2 and 8?). 
 
 | Freq.                              | Percent |       |
 |------------------------------------|---------|-------|
