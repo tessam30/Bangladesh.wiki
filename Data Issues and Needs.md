@@ -2,12 +2,24 @@
 
 ***
 
-1. GPS information (Question A08)
-2. Survey Sampling Weights
-3. Shocks - about 3,000 households do not appear to have responses to the shock module; Why?
-4. Expenditure calculations (or processed data)
-5. "Other" - where is this information contained
-6. Ownership of cultivable land -- What information determines this (2 and 8?). 
+* GPS information (Question A08)
+* Survey Sampling Weights
+* Shocks - about 3,000 households do not appear to have responses to the shock module; Why? See below for breakdown by Division.
+
+| Division Name | No    | Yes | Missing | Total |
+|---------------|-------|-----|---------|-------|
+| Barisal       | 390   | 89  | 221     | 700   |
+| Chittagong    | 421   | 26  | 513     | 960   |
+| Dhaka         | 869   | 96  | 1,015   | 1,980 |
+| Khulna        | 528   | 68  | 424     | 1,020 |
+| Rajshahi      | 307   | 13  | 260     | 580   |
+| Rangpur       | 259   | 28  | 256     | 543   |
+| Sylhet        | 381   | 52  | 287     | 720   |
+| Total         | 3,155 | 372 | 2,976   | 6,503 |
+
+* Expenditure calculations (or processed data)
+* "Other" - where is this information contained
+* Ownership of cultivable land -- What information determines this (2 and 8?). 
 
 | Freq.                              | Percent |       |
 |------------------------------------|---------|-------|
