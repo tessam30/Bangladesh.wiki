@@ -4,7 +4,7 @@
 
 * GPS information (Question A08)
 * Survey Sampling Weights
-* Shocks - about 3,000 households do not appear to have responses to the shock module; Why? See below for breakdown by Division.
+* Shocks - about 3,000 households do not appear to have responses to the shock module; Why? See below for breakdown by Division for the flood shock variable.
 
 | Division Name | No    | Yes | Missing | Total |
 |---------------|-------|-----|---------|-------|
