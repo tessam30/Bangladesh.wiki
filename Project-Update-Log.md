@@ -8,6 +8,15 @@ Finished processing the following modules as of 11/17/2014. Derived data needs t
 * 04_tlus - tropical livestock units calculated; animal value estimated
 * 06_financial - household savings and loans information  
 
-TODO this week  
+TODO   
 * 07_shocks - household shocks
-* 05_nc -Create natural capital variables (land)
+* 05_nc -Create natural capital variables (land)  
+
+=====  
+
+### 11/25/2014 Update
+* 07_shocks - Finished processing
+* 05_nc - Created natural capital and land holding variables
+
+TODO 
+* Continue processing remaining parts of survey. Will coordinate with Aaron to start processing Women's Empowerment module and basic consumption.
