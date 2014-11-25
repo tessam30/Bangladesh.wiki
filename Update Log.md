@@ -19,4 +19,4 @@ TODO
 * 05_nc - Created natural capital and land holding variables
 
 TODO 
-* Continue processing remaining parts of survey. Will coordinate with Aaron to start processing Women's Empowerment module and basic consumption.
+* Continue processing remaining parts of survey. Will coordinate with Aaron to start processing Women's Empowerment, crop production, and basic consumption components.
