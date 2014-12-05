@@ -8,3 +8,8 @@ Jakobsen, Kristian. "Livelihood asset maps: a multidimensional approach to measu
 What are the Sources of Risk and How do people cope? Insights from household surveys in 16 countries
 . (2014). Heltberg, R. Oviedo, A.M., Talukdar, F. The World Bank. pp 1-21.  
 
+[Bangladesh FY 2011-2015 Multi-Year Strategy.]  
+
+
+[1]: http://www.feedthefuture.gov/sites/default/files/country/strategies/files/BangladeshFTFMulti-YearStrategy.pdf
+
