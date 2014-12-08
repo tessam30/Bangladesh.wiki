@@ -26,7 +26,8 @@ TODO
 ### 12/5/2014 Update  
 * Had jury duty most of the week
 * Catching up on data details
-* Discussed where to focus processing efforts (Food security for now).
+* Discussed where to focus processing efforts (Food security for now).  
+
 =====  
 
 ### 12/9/2014 Update
