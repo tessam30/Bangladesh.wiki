@@ -20,3 +20,13 @@ TODO
 
 TODO 
 * Continue processing remaining parts of survey. Will coordinate with Aaron to start processing Women's Empowerment, crop production, and basic consumption components.
+
+=====  
+
+### 12/5/2014 Update  
+* Had jury duty most of the week
+* Catching up on data details
+* Discussed where to focus processing efforts (Food security for now).
+=====  
+
+### 12/9/2014 Update
