@@ -26,7 +26,9 @@ Around 6,500 households were surveyed using a two-stage stratified sampling desi
 | Sylhet  | 36  | 720 |  
 | FTF Zone  | 50  |  1000 | 
 
-After selecting the PSUs, the survey team conducted a complete census of the 325 selected villages. From the census list, 20 households were randomly selected and interviews were conducted with male and female respondents from each household. 
+After selecting the PSUs, the survey team conducted a complete census of the 325 selected villages. From the census list, 20 households were randomly selected and interviews were conducted with male and female respondents from each household.   
+
+The survey started on October 26, 2011. The survey of the FTF zone was completed on November 30, 2011, and the entire BIHS was completed by March 15, 2012.  
 
 [1]: http://www.usaid.gov/sites/default/files/documents/1867/FTF-baseline-Bangladesh-Final-Report.pdf    
 [2]: http://en.wikipedia.org/wiki/Administrative_geography_of_Bangladesh  
