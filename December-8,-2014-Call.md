@@ -9,5 +9,4 @@
 * Global acute malnutrition rates; ability to recover from shocks; 
 * Relationships to forested areas and wetlands; Livelihoods associate with resource bases; 
 * Capacity to recover;respond to shock; 
-* Can we test if households are resilient to shocks in terms of who has received remittances & has had a shock; What we need to isolate is when the shock occurred and when the remittances were received;
-* 
+* Can we test if households are resilient to shocks in terms of who has received remittances & has had a shock; What we need to isolate is when the shock occurred and when the remittances were received.
