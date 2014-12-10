@@ -18,6 +18,7 @@ Data
 * 17 food categories including alcohol & tobacco
 
 [Food Diversity Presentations from WFP][2]  
+[Food Consumption Analysis][3]
 
 Diet Diversity - number of foods/groups consumed over period  
 Food Frequency - number of times a food/group is consumed
@@ -46,3 +47,4 @@ Weights are as follows:
 
 [1]: https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=0CCwQFjAC&url=http%3A%2F%2Fwww.researchgate.net%2Fpublication%2F5056359_Dietary_diversity_as_a_food_security_indicator%2Flinks%2F09e4150ab85a53bf74000000&ei=LGGHVLPkI4S_ggSxnoSQCw&usg=AFQjCNEQ2oTjxcYhdo-mm9A_xKUWdnXANg&bvm=bv.81449611,d.eXY  
 [2]: http://home.wfp.org/stellent/groups/public/documents/ena/wfp196627.pdf  
+[3]: http://documents.wfp.org/stellent/groups/public/documents/manual_guide_proced/wfp197216.pdf  
