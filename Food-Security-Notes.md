@@ -23,10 +23,10 @@ Diet Diversity - number of foods/groups consumed over period
 Food Frequency - number of times a food/group is consumed
 
 WFP Formula for weighted index or __Food Consumption Score__    
-FCS = staple(a*x) + pulse(a*x) + veg(a*x) + fruit(a*x) + animal(a*x) + sugar(a*x) + dairy(a*x) + oil(a*x)  
+FCS = staple(A x Y) + pulse(A x Y) + veg(A x Y) + fruit(A x Y) + animal(A x Y) + sugar(A x Y) + dairy(A x Y) + oil(A x Y)  
 where:  
-* x_i = frequencies of food consumption  
-* a_i = weight of each food group
+* Y_i = frequencies of food consumption  
+* A_i = weight of each food group
 
 Weights are as follows:  
 
