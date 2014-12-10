@@ -40,7 +40,7 @@ Weights are as follows:
 | Beef, goat, poultry, pork, eggs and fish                                      | Meat and fish | 4      |
 | Milk, yogurt, and other dairy                                                 | Milk          | 4      |
 | Sugar and sugar products                                                      | Sugar         | 0.5    |
-| Oils, fats and butter                                                         | Oil           | .05    |
+| Oils, fats and butter                                                         | Oil           | 0.5    |
 | Condiments                                                                    | Condiments    | 0      |
   
 
