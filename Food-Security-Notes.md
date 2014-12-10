@@ -32,19 +32,20 @@ where:
 
 Weights are as follows:  
 
-| __Food Items__ | __Food Groups__ | __Weight__ | __Variables__ | __Max value__ |
-|-------------------------------------------------------------------------------|:---------------:|:----------:|-----------------------------|-----------|
-| Maize , maize porridge, rice, sorghum, millet pasta, bread, and other cereals | Cereals | 2 | x3_07_, x3_07_, x3_07_4 | 14 |
-| Cassava, potatoes, and sweet potatoes | Tubers | 2 | x3_07_3 | 14 |
-| Beans, peas, groundnuts and cashew nuts | Pulses | 3 | x3_07_7, x3_07_16 | 21 |
-| Vegetables and leaves | Vegetables | 1 | x3_07_5 | 7 |
-| Fruits | Fruit | 1 | x3_07_6 | 7 |
-| Beef, goat, poultry, pork, eggs and fish | Meat and fish | 4 | x3_07_10,x3_07_11, x3_07_12 | 28 |
-| Milk, yogurt, and other dairy | Milk | 4 | x3_07_9 | 28 |
-| Sugar and sugar products | Sugar | 0.5 | x3_07_14 | 3.5 |
-| Oils, fats and butter | Oil | 0.5 | x3_07_13 | 3.5 |
-| Condiments | Condiments | 0 |  |  |
-| __Totals__ |  |  |  | __126__ |
+|  | __Food Items__ | __Food Groups__ | __Weight__ | __Variables__ | __Max value__   |
+|---|-------------------------------------------------------------------------------|:---------------:|:----------:|-----------------------------|-----------------|
+| 1 | Maize , maize porridge, rice, sorghum, millet pasta, bread, and other cereals | Cereals | 2 | x3_07_, x3_07_, x3_07_4 | 14 |
+| 1 | Cassava, potatoes, and sweet potatoes | Tubers | 2 | x3_07_3 | 14 |
+| 2 | Beans, peas, groundnuts and cashew nuts | Pulses | 3 | x3_07_7, x3_07_16 | 21 |
+| 3 | Vegetables and leaves | Vegetables | 1 | x3_07_5 | 7 |
+| 4 | Fruits | Fruit | 1 | x3_07_6 | 7 |
+| 5 | Beef, goat, poultry, pork, eggs and fish | Meat and fish | 4 | x3_07_10,x3_07_11, x3_07_12 | 28 |
+| 6 | Milk, yogurt, and other dairy | Milk | 4 | x3_07_9 | 28 |
+| 7 | Sugar and sugar products | Sugar | 0.5 | x3_07_14 | 3.5 |
+| 8 | Oils, fats and butter | Oil | 0.5 | x3_07_13 | 3.5 |
+|  | Condiments | Condiments | 0 |  |  |
+|  | __Totals__ |  |  |  | __126__ |  
+* Where main staples are measured only once using the max of the two categories.  
 
   
 [1]: https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=0CCwQFjAC&url=http%3A%2F%2Fwww.researchgate.net%2Fpublication%2F5056359_Dietary_diversity_as_a_food_security_indicator%2Flinks%2F09e4150ab85a53bf74000000&ei=LGGHVLPkI4S_ggSxnoSQCw&usg=AFQjCNEQ2oTjxcYhdo-mm9A_xKUWdnXANg&bvm=bv.81449611,d.eXY  
