@@ -19,7 +19,7 @@ Data
 
 [Food Diversity Presentations from WFP][2]  
 
-Diet Diversity - number of foods/groups consumed over period
+Diet Diversity - number of foods/groups consumed over period  
 Food Frequency - number of times a food/group is consumed
 
 WFP Formula for weighted index or __Food Consumption Score__    
