@@ -44,7 +44,7 @@ Weights are as follows:
 | 7 | Sugar and sugar products | Sugar | 0.5 | x3_07_14 | 3.5 |
 | 8 | Oils, fats and butter | Oil | 0.5 | x3_07_13 | 3.5 |
 |  | Condiments | Condiments | 0 |  |  |
-|  | __Totals__ |  |  |  | __126__ |  
+|  | __Totals__ |  |  |  | __112__ |  
 * Where main staples are measured only once using the max of the two categories.  
 
   
