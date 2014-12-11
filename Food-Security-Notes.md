@@ -18,7 +18,7 @@ Data
 * 17 food categories including alcohol & tobacco
 
 [Food Diversity Presentations from WFP][2]  
-[Food Consumption Analysis][3]
+[Food Consumption Analysis][3]  
 [Bangladesh Thresholds][4]  
 
 Diet Diversity - number of foods/groups consumed over period  
