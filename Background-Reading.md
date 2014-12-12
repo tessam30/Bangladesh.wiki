@@ -10,6 +10,9 @@ What are the Sources of Risk and How do people cope? Insights from household sur
 
 [Bangladesh FY 2011-2015 Multi-Year Strategy.][1]  
 
+[Nine simple ways to make it easier to (re)use your data][2]  
+
 
 [1]: http://www.feedthefuture.gov/sites/default/files/country/strategies/files/BangladeshFTFMulti-YearStrategy.pdf
+[2]: http://library.queensu.ca/ojs/index.php/IEE/article/view/4608/4898  
 
