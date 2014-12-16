@@ -30,4 +30,11 @@ TODO
 
 =====  
 
-### 12/9/2014 Update
+### 12/9/2014 Update  
+* Created food security variables: Food Consumption Score and Diet Diversity index  
+* Created graphics showing the distribution of the scores across various geographic units  
+
+=====  
+
+### 12/15/2014 Update  
+* Looking at women's empowerment modules to determine which variables to create.
