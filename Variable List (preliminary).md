@@ -87,13 +87,13 @@ The list below is the preliminary variable list that will be investigated as par
 
 ***
 
-*Safety nets (TODO)*  
+*Safety nets *  
 * 77/all  
 * 78/all  
 
 ***
 
-*Migration/Remittances (TODO)*  
+*Migration/Remittances *  
 * 79/V1_01  
 * 81/V2_01  
 * 82/V3_01  
@@ -101,7 +101,7 @@ The list below is the preliminary variable list that will be investigated as par
 
 ***
 
-*Food Security (TODO)* 
+*Food Security * 
 * 90/all 
 
 
