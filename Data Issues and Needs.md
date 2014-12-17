@@ -32,3 +32,6 @@
 | other residential/commercial  plot | 107     | 0.42  |
 | cultivable pond                    | 1,405   | 5.53  |
 | derelict pond                      | 376     | 1.48  |
+
+Processing the data for the WEIA and found that in 067_mod_weai_wb_male.dta wa01 does not uniquely identify the household. There are 3 duplicates for hhid 6501, 6502, 6503, dropped latter and moving on.  
+
