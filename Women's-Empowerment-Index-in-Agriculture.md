@@ -5,6 +5,8 @@ The Women's Empowerment in Agriculture Index (WEAI) track's women's engagement i
 + leadership
 + time use
 
+The index is composed of two domains 1) The 5 domains of empowerment and 2) the Gender parity index. The former measures empowerment in the five dimensions listed above and the latter captures women's achievements relative to the primary male in the household. The indices ranges from 0-1 and higher values reflect greater empowerment.  Final index is a weighted sum of the two indices.  
+ 
 [The Women’s Empowerment in Agriculture Index][1]   
 [Brief Summary of WEAI][2]  
 [Stata Data Prep][3]  
