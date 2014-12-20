@@ -20,6 +20,7 @@ Data
 [Food Diversity Presentations from WFP][2]  
 [Food Consumption Analysis][3]  
 [Bangladesh Thresholds][4]  
+[ ][5]  
 
 Diet Diversity - number of foods/groups consumed over period  
 Food Frequency - number of times a food/group is consumed
@@ -52,3 +53,4 @@ Weights are as follows:
 [2]: http://home.wfp.org/stellent/groups/public/documents/ena/wfp196627.pdf  
 [3]: http://documents.wfp.org/stellent/groups/public/documents/manual_guide_proced/wfp197216.pdf  
 [4]: http://foodsecuritycluster.net/sites/default/files/WFP_BAN_FCS%20technical%20guideline_Bangladesh%20context_Jan09.pdf  
+[5]: http://www.fantaproject.org/monitoring-and-evaluation/minimum-dietary-diversity-women-indicator-mddw
