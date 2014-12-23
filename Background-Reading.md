@@ -10,6 +10,8 @@ What are the Sources of Risk and How do people cope? Insights from household sur
 
 Where are the poor? [Experiences with the Development and Use of Poverty Maps][3]. Henniger, N. and Snel, M. World Resource Institute.
 
+[Analysing data across geographic scales in Honduras: detecting levels of organisation within systems][4]. Nelson, A. Agriculture, Ecosystems and Environment 85 (2001) 107–131  
+
 [Bangladesh FY 2011-2015 Multi-Year Strategy.][1]  
 
 [Nine simple ways to make it easier to (re)use your data][2]  
@@ -18,4 +20,5 @@ Where are the poor? [Experiences with the Development and Use of Poverty Maps][3
 [1]: http://www.feedthefuture.gov/sites/default/files/country/strategies/files/BangladeshFTFMulti-YearStrategy.pdf
 [2]: http://library.queensu.ca/ojs/index.php/IEE/article/view/4608/4898  
 [3]: http://pdf.wri.org/wherepoor.pdf  
+[4]: http://www.dpi.inpe.br/cursos/tutoriais/modelagem/referencias/nelson_LUCC_Honduras.pdf  
 
