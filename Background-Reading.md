@@ -8,6 +8,8 @@ Jakobsen, Kristian. "Livelihood asset maps: a multidimensional approach to measu
 What are the Sources of Risk and How do people cope? Insights from household surveys in 16 countries
 . (2014). Heltberg, R. Oviedo, A.M., Talukdar, F. The World Bank. pp 1-21.  
 
+Where are the poor? [Experiences with the Development and Use of Poverty Maps][3]. Henniger, N. and Snel, M. World Resource Institute.
+
 [Bangladesh FY 2011-2015 Multi-Year Strategy.][1]  
 
 [Nine simple ways to make it easier to (re)use your data][2]  
@@ -15,4 +17,5 @@ What are the Sources of Risk and How do people cope? Insights from household sur
 
 [1]: http://www.feedthefuture.gov/sites/default/files/country/strategies/files/BangladeshFTFMulti-YearStrategy.pdf
 [2]: http://library.queensu.ca/ojs/index.php/IEE/article/view/4608/4898  
+[3]: http://pdf.wri.org/wherepoor.pdf  
 
