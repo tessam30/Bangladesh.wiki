@@ -35,7 +35,7 @@ Weights are as follows:
 
 |  | __Food Items__ | __Food Groups__ | __Weight__ | __Variables__ | __Max value__   |
 |---|-------------------------------------------------------------------------------|:---------------:|:----------:|-----------------------------|-----------------|
-| 1 | Maize , maize porridge, rice, sorghum, millet pasta, bread, and other cereals | Cereals | 2 | x3_07_, x3_07_, x3_07_4 | 14 |
+| 1 | Maize , maize porridge, rice, sorghum, millet pasta, bread, and other cereals | Cereals | 2 | x3_07_1, x3_07_2, x3_07_4 | 14 |
 | 1 | Cassava, potatoes, and sweet potatoes | Tubers | 2 | x3_07_3 | 14 |
 | 2 | Beans, peas, groundnuts and cashew nuts | Pulses | 3 | x3_07_7, x3_07_16 | 21 |
 | 3 | Vegetables and leaves | Vegetables | 1 | x3_07_5 | 7 |
