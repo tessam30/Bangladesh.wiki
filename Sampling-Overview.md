@@ -32,6 +32,7 @@ The survey started on October 26, 2011. The survey of the FTF zone was completed
 
 ### Sampling Weights  
 Two sets of sampling weights have been provided with the data (FTF_BIHS_household expenditure_Zihad_2_wq.dta). Use the ```[aw=popweight]``` option in Stata to apply the sampling weights.  
+  
 For the FTF sample:  
 Household weight: wgt_new  
 Population weight: popwgt  
