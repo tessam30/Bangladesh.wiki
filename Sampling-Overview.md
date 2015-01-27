@@ -30,5 +30,14 @@ After selecting the PSUs, the survey team conducted a complete census of the 325
 
 The survey started on October 26, 2011. The survey of the FTF zone was completed on November 30, 2011, and the entire BIHS was completed by March 15, 2012.  
 
+### Sampling Weights  
+Two sets of sampling weights have been provided with the data (FTF_BIHS_household expenditure_Zihad_2_wq.dta). Use the ```[aw=popweight]``` option in Stata to apply the sampling weights.  
+For the FTF sample:  
+Household weight: wgt_new  
+Population weight: popwgt  
+ 
+For the BIHS sample:  
+Household weight: hhweight  
+Population weight: popweight  
 [1]: http://www.usaid.gov/sites/default/files/documents/1867/FTF-baseline-Bangladesh-Final-Report.pdf    
 [2]: http://en.wikipedia.org/wiki/Administrative_geography_of_Bangladesh  
