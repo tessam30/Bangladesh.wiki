@@ -12,6 +12,8 @@ Where are the poor? [Experiences with the Development and Use of Poverty Maps][3
 
 [Analysing data across geographic scales in Honduras: detecting levels of organisation within systems][4]. Nelson, A. Agriculture, Ecosystems and Environment 85 (2001) 107–131  
 
+[Household Dietary Diversity and Food Expenditures Are Closely Linked in Rural Bangladesh, Increasing the Risk of Malnutrition Due to the Financial Crisis ][5]. Thorne-Lyman et al. (2009)
+
 [Bangladesh FY 2011-2015 Multi-Year Strategy.][1]  
 
 [Nine simple ways to make it easier to (re)use your data][2]  
@@ -21,4 +23,4 @@ Where are the poor? [Experiences with the Development and Use of Poverty Maps][3
 [2]: http://library.queensu.ca/ojs/index.php/IEE/article/view/4608/4898  
 [3]: http://pdf.wri.org/wherepoor.pdf  
 [4]: http://www.dpi.inpe.br/cursos/tutoriais/modelagem/referencias/nelson_LUCC_Honduras.pdf  
-
+[5]: http://www.sightandlife.org/fileadmin/data/Publications/Dietary_diversity_in_rural_bangladesh.pdf  
