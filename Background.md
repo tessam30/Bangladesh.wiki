@@ -48,8 +48,7 @@ Household’s shifting in and out of poverty is due to:
 * private social safety network is inadequate (gifts, donations)  
 * public social safety network are insufficient  
 * Households may be more likely to smooth assets then consumption b/c they represent foregone income  potential in the future;  
-* Nutrition and productivity links;  
-
+Nutrition and productivity links;  
 * Coping strategy employed by households may be dependent on composition of household. For example, how the shock is allocated/absorbed by the household may be directly tied to the health/human capital and productivity. Most productive members of the household may be “more” protected, OR the healthiest may be most inflicted because of their resilience.
 
 * Finds that drought shock affects women’s health  
@@ -61,7 +60,6 @@ _Dietary Diversity_
 * Labadarios, D., Steyn, N.P., and Nel, J. (2011), “How diverse is the diet of adult South African?”, Nutrition Journal, Vol. 10, No. 33.  
 
 * Smith, L.C. (2004), “Understanding the causes of food insecurity in Sub-Saharan Africa: Do the determinants of diet quantity and quality differ?”, Mimeo. International Food Policy Research Institute, Washington D.C.  
-
 
 __Simultaneity Bias__
 "The reasons for such endogeneity of income are the classical simultaneity, omission and measurement errors biases: some of these bias may either lead to the underestimation (downward bias) or the overestimation (upward bias) of the income effect. An example of simultaneity bias is the fact that child schooling and household income are jointly determined through the joint determination of child schooling and child labor; in other words, the more a child works, the lower its schooling enrollment but the higher the total household income (downward bias).
