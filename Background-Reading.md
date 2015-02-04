@@ -5,8 +5,7 @@ Benson, Todd, Jordan Chamberlin, and Ingrid Rhinehart. "An investigation of the 
 
 Jakobsen, Kristian. "Livelihood asset maps: a multidimensional approach to measuring risk-management capacity and adaptation policy targeting—a case study in Bhutan." *Regional Environmental Change* 13 (2013) 219-233.
 
-What are the Sources of Risk and How do people cope? Insights from household surveys in 16 countries
-. (2014). Heltberg, R. Oviedo, A.M., Talukdar, F. The World Bank. pp 1-21.  
+What are the Sources of Risk and How do people cope? Insights from household surveys in 16 countries (2014). Heltberg, R. Oviedo, A.M., Talukdar, F. The World Bank. pp 1-21.  
 
 Where are the poor? [Experiences with the Development and Use of Poverty Maps][3]. Henniger, N. and Snel, M. World Resource Institute.
 
@@ -14,6 +13,8 @@ Where are the poor? [Experiences with the Development and Use of Poverty Maps][3
 
 [Household Dietary Diversity and Food Expenditures Are Closely Linked in Rural Bangladesh, Increasing the Risk of Malnutrition Due to the Financial Crisis ][5]. Thorne-Lyman et al. (2009)
 
+[Determinants of Dietary Quality: Evidence from Bangladesh][6]. Rashid, D. & L. Smith (2006).
+ 
 [Bangladesh FY 2011-2015 Multi-Year Strategy.][1]  
 
 [Nine simple ways to make it easier to (re)use your data][2]  
@@ -24,3 +25,4 @@ Where are the poor? [Experiences with the Development and Use of Poverty Maps][3
 [3]: http://pdf.wri.org/wherepoor.pdf  
 [4]: http://www.dpi.inpe.br/cursos/tutoriais/modelagem/referencias/nelson_LUCC_Honduras.pdf  
 [5]: http://www.sightandlife.org/fileadmin/data/Publications/Dietary_diversity_in_rural_bangladesh.pdf  
+[6]: http://ageconsearch.umn.edu/bitstream/21326/1/sp06ra11.pdf  
