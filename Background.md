@@ -61,7 +61,7 @@ _Dietary Diversity_
 
 * Smith, L.C. (2004), “Understanding the causes of food insecurity in Sub-Saharan Africa: Do the determinants of diet quantity and quality differ?”, Mimeo. International Food Policy Research Institute, Washington D.C.  
 
-__Simultaneity Bias__
+__Simultaneity Bias__  
 "The reasons for such endogeneity of income are the classical simultaneity, omission and measurement errors biases: some of these bias may either lead to the underestimation (downward bias) or the overestimation (upward bias) of the income effect. An example of simultaneity bias is the fact that child schooling and household income are jointly determined through the joint determination of child schooling and child labor; in other words, the more a child works, the lower its schooling enrollment but the higher the total household income (downward bias).
 A then example of omission bias is the fact that income is correlated with parental abilities and parental preferences towards education, which could either positively influence child schooling (upward bias) or else negatively (downward bias) if skilled parents put their children to work early in order to transmit their savoir-faire. Another example is the fact that richer parents may locate in villages with a better school (Vi), thus implying a relatively lower net cost i/_i (upward bias). Lastly, our measure of income could be subject to measurement errors (downward bias).  
 
