@@ -6,4 +6,7 @@ Search Neighborhood values?
 General properties  
 * transformations?
 * Semi-variogram type?
-* 
+* overlap factor?
+* search neighborhood
+* Raster mask? (Admin 0 presumably)
+
