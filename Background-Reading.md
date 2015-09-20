@@ -21,6 +21,8 @@ Where are the poor? [Experiences with the Development and Use of Poverty Maps][3
 
 [Nine simple ways to make it easier to (re)use your data][2]  
 
+[Effect of Maternal Education on Stunting in Kenya](http://www.ncbi.nlm.nih.gov/pubmed/20848172)
+
 
 [1]: http://www.feedthefuture.gov/sites/default/files/country/strategies/files/BangladeshFTFMulti-YearStrategy.pdf
 [2]: http://library.queensu.ca/ojs/index.php/IEE/article/view/4608/4898  
