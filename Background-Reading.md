@@ -23,6 +23,8 @@ Where are the poor? [Experiences with the Development and Use of Poverty Maps][3
 
 [Effect of Maternal Education on Stunting in Kenya](http://www.ncbi.nlm.nih.gov/pubmed/20848172)
 
+[Vaccination and Stunting](http://www.hsph.harvard.edu/program-on-the-global-demography-of-aging/WorkingPapers/2011/PGDA_WP_69.pdf)
+
 
 [1]: http://www.feedthefuture.gov/sites/default/files/country/strategies/files/BangladeshFTFMulti-YearStrategy.pdf
 [2]: http://library.queensu.ca/ojs/index.php/IEE/article/view/4608/4898  
