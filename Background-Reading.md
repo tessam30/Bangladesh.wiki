@@ -25,6 +25,8 @@ Where are the poor? [Experiences with the Development and Use of Poverty Maps][3
 
 [Vaccination and Stunting](http://www.hsph.harvard.edu/program-on-the-global-demography-of-aging/WorkingPapers/2011/PGDA_WP_69.pdf)
 
+[2011 National Report on Violence Against Women](http://203.112.218.66/WebTestApplication/userfiles/Image/Latest%20Statistics%20Release/VAW_Survey_2011.pdf)
+
 
 [1]: http://www.feedthefuture.gov/sites/default/files/country/strategies/files/BangladeshFTFMulti-YearStrategy.pdf
 [2]: http://library.queensu.ca/ojs/index.php/IEE/article/view/4608/4898  
